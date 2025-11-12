@@ -1,5 +1,46 @@
 # Changelog
 
+## [2025.11.4](https://github.com/jdx/mise/compare/v2025.11.3..v2025.11.4) - 2025-11-12
+
+### 📦 Registry
+
+- add xcsift by @alexey1312 in [#6923](https://github.com/jdx/mise/pull/6923)
+- add tools: magika & xxh by @IceCodeNew in [#6909](https://github.com/jdx/mise/pull/6909)
+- add aliases to aqua-backend tools by @IceCodeNew in [#6910](https://github.com/jdx/mise/pull/6910)
+
+### 🐛 Bug Fixes
+
+- **(cli)** intercept --help flag to show task help instead of executing task by @jdx in [#6955](https://github.com/jdx/mise/pull/6955)
+- remove temporary files after install by @vmeurisse in [#6948](https://github.com/jdx/mise/pull/6948)
+
+### 📚 Documentation
+
+- **(snapcraft)** update `summary` & `description` shown in snapcraft.io by @phanect in [#6926](https://github.com/jdx/mise/pull/6926)
+
+### 📦️ Dependency Updates
+
+- lock file maintenance by @renovate[bot] in [#6932](https://github.com/jdx/mise/pull/6932)
+
+### New Contributors
+
+- @IceCodeNew made their first contribution in [#6910](https://github.com/jdx/mise/pull/6910)
+- @alexey1312 made their first contribution in [#6923](https://github.com/jdx/mise/pull/6923)
+
+### 📦 Aqua Registry Updates
+
+#### New Packages (6)
+
+- [`CrociDB/bulletty`](https://github.com/CrociDB/bulletty)
+- [`Gaurav-Gosain/tuios`](https://github.com/Gaurav-Gosain/tuios)
+- [`ck-zhang/reddix`](https://github.com/ck-zhang/reddix)
+- [`hokaccha/spannerdef`](https://github.com/hokaccha/spannerdef)
+- [`lasantosr/intelli-shell`](https://github.com/lasantosr/intelli-shell)
+- [`zerocore-ai/microsandbox`](https://github.com/zerocore-ai/microsandbox)
+
+#### Updated Packages (2)
+
+- [`cue-lang/cue`](https://github.com/cue-lang/cue)
+- [`flutter/flutter`](https://github.com/flutter/flutter)
 ## [2025.11.3](https://github.com/jdx/mise/compare/v2025.11.2..v2025.11.3) - 2025-11-07
 
 ### 📦 Registry
